@@ -85,8 +85,8 @@ Key transformations performed:
 | Model | Accuracy | Macro F1 |
 |-------|----------|-----------|
 | Dummy Classifier | 0.345 | 0.171 |
-| Logistic Regression | 0.309 | 0.304 |
-| CatBoost Base | 0.381 | 0.356 |
+| Logistic Regression | 0.278 | 0.271 |
+| CatBoost Base | 0.399 | 0.398 |
 | **CatBoost Tuned (Final Model)** | **0.399** | **0.398** |
 
 ---
