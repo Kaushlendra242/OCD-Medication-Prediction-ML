@@ -118,6 +118,7 @@ streamlit run app.py
 **📝 Project Authors**
 
 Kaushlendra Pratap Singh 
+
 Data Analyst & Machine Learning& Data Scienist Practitioner
 
 ---
